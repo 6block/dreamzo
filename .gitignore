@@ -1,0 +1,13 @@
+# Releases — heavy binaries are attached to GitHub Releases, not committed.
+*.dmg
+*.exe
+*.zip
+*.AppImage
+*.deb
+*.blockmap
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
